@@ -68,14 +68,14 @@ function ContactForm() {
 
           setTimeout(() => {
             setIsSuccessVisible(false);
-          }, 500);
+          }, 1500);
         } else {
           setIsErrorVisible(true);
           console.error('Error sending email:', response);
 
           setTimeout(() => {
             setIsErrorVisible(false);
-          }, 500);
+          }, 1500);
         }
       } catch (error) {
         setIsErrorVisible(true);
@@ -83,7 +83,7 @@ function ContactForm() {
 
         setTimeout(() => {
           setIsErrorVisible(false);
-        }, 500);
+        }, 1500);
       }
     }
   };
