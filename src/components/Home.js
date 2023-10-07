@@ -317,13 +317,9 @@ class Index extends React.Component {
                         </p>
                       </div>
                       <div className="mbr-section-btn item-footer mt-2">
-                        <a
-                          href="research"
-                          className="btn item-btn btn-info display-4"
-                          target="_blank"
-                        >
-                          Learn More &gt;
-                        </a>
+                        <Link to="/Research" className="btn item-btn btn-info display-4">
+                        Learn More &gt;
+                        </Link>
                       </div>
                     </div>
                   </div>
@@ -344,13 +340,9 @@ class Index extends React.Component {
                         </p>
                       </div>
                       <div className="mbr-section-btn item-footer mt-2">
-                        <a
-                          href="development"
-                          className="btn item-btn btn-info display-4"
-                          target="_blank"
-                        >
+                       <Link to="/Development" className="btn item-btn btn-info display-4">
                           Learn More &gt;
-                        </a>
+                        </Link>
                       </div>
                     </div>
                   </div>
@@ -372,13 +364,9 @@ class Index extends React.Component {
                         </p>
                       </div>
                       <div className="mbr-section-btn item-footer mt-2">
-                        <a
-                          href="marketing"
-                          className="btn item-btn btn-info display-4"
-                          target="_blank"
-                        >
-                          Learn More &gt;
-                        </a>
+                      <Link to="/marketing" className="btn item-btn btn-info display-4">
+                        Learn More &gt;
+                      </Link>
                       </div>
                     </div>
                   </div>
@@ -482,21 +470,21 @@ class Index extends React.Component {
                     <ul className="list mbr-fonts-style display-4">
                       <li className="mbr-text item-wrap">
                         <span style={{ fontSize: "1rem" }}>
-                          <a href="research" className="text-info text-primary">
-                            Research
-                          </a>
+                          <Link to="/Research" className="text-info text-primary">
+                          Research
+                          </Link>
                         </span>
                         <br />
                       </li>
                       <li className="mbr-text item-wrap">
-                        <a href="development" className="text-info text-primary">
+                        <Link to="/Development" className="text-info text-primary">
                           Development
-                        </a>
+                        </Link>
                       </li>
                       <li className="mbr-text item-wrap">
-                        <a href="marketing" className="text-info text-primary">
+                        <Link to="/Marketing" className="text-info text-primary">
                           Marketing
-                        </a>
+                        </Link>
                       </li>
                     </ul>
                   </div>
