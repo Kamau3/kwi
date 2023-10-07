@@ -1,5 +1,6 @@
 import React from 'react';
 import Navbar from './Navbar';
+import { Link } from 'react-router-dom';
 
 
 // Import CSS files
@@ -154,14 +155,14 @@ function About() {
                                     <div className="card-wrapper">
                                         <div className="card-box align-center">
                                             <div className="image-wrapper">
-                                                <a href="mailto:info@kwimu.cloud">
+                                                <Link to="mailto:info@kwimu.cloud">
                                                     <span
                                                         className="mbr-iconfont mobi-mbri-letter mobi-mbri"
                                                         style={{
                                                             color: "rgb(0, 255, 255)",
                                                             fill: "rgb(0, 255, 255)"
                                                         }} />
-                                                </a>
+                                                </Link>
                                             </div>
                                             <h4 className="card-title mbr-fonts-style mb-2 display-2">
                                                 <strong>Email</strong>
@@ -170,9 +171,9 @@ function About() {
                                                 We will reply as soon as possible
                                             </p>
                                             <h5 className="link mbr-fonts-style display-7">
-                                                <a href="mailto:info@kwimu.cloud" className="text-info">
+                                                <Link to="mailto:info@kwimu.cloud" className="text-info">
                                                     Send us an email
-                                                </a>
+                                                </Link>
                                             </h5>
                                         </div>
                                     </div>
@@ -181,14 +182,14 @@ function About() {
                                     <div className="card-wrapper">
                                         <div className="card-box align-center">
                                             <div className="image-wrapper">
-                                                <a href="https://wa.me/254791472688">
+                                                <Link to="https://wa.me/254791472688">
                                                     <span
                                                         className="mbr-iconfont mobi-mbri-mobile-2 mobi-mbri"
                                                         style={{
                                                             color: "rgb(0, 255, 255)",
                                                             fill: "rgb(0, 255, 255)"
                                                         }} />
-                                                </a>
+                                                </Link>
                                             </div>
                                             <h4 className="card-title mbr-fonts-style align-center mb-2 display-2">
                                                 <strong>Phone</strong>
@@ -197,9 +198,9 @@ function About() {
                                                 Mon - Fri 09:00 - 18:00
                                             </p>
                                             <h5 className="link mbr-black mbr-fonts-style display-7">
-                                                <a href="tel:+254791472688" className="text-info">
+                                                <Link to="tel:+254791472688" className="text-info">
                                                     Call/ WhatsApp (+254) 791472688&nbsp;
-                                                </a>
+                                                </Link>
                                             </h5>
                                         </div>
                                     </div>
@@ -376,21 +377,21 @@ function About() {
                                     <ul className="list mbr-fonts-style display-4">
                                         <li className="mbr-text item-wrap">
                                             <span style={{ fontSize: "1rem" }}>
-                                                <a href="Research" className="text-info text-primary">
+                                                <Link to="/research" className="text-info text-primary">
                                                     Research
-                                                </a>
+                                                </Link>
                                             </span>
                                             <br />
                                         </li>
                                         <li className="mbr-text item-wrap">
-                                            <a href="Development" className="text-info text-primary">
+                                            <Link to="/development" className="text-info text-primary">
                                                 Development
-                                            </a>
+                                            </Link>
                                         </li>
                                         <li className="mbr-text item-wrap">
-                                            <a href="Marketing" className="text-info text-primary">
+                                            <Link to="/marketing" className="text-info text-primary">
                                                 Marketing
-                                            </a>
+                                            </Link>
                                         </li>
                                     </ul>
                                 </div>
