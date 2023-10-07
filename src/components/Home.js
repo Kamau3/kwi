@@ -417,7 +417,7 @@ class Index extends React.Component {
                           We will reply as soon as possible
                         </p>
                         <h5 className="link mbr-fonts-style display-7">
-                          <Link to
+                          <Link
                                 to="mailto:info@kwimu.cloud"
                                 className="text-info text-primary"
                           >
