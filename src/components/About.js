@@ -86,9 +86,9 @@ function About() {
                                         to a greener future.
                                     </p>
                                     <div className="mbr-section-btn mt-3">
-                                        <a className="btn btn-secondary display-7" href="About#contacts1-v">
+                                        <Link to="/about#contacts1-v" className="btn btn-secondary display-7">
                                             Contact Us
-                                        </a>
+                                        </Link>
                                     </div>
                                 </div>
                             </div>
@@ -377,19 +377,19 @@ function About() {
                                     <ul className="list mbr-fonts-style display-4">
                                         <li className="mbr-text item-wrap">
                                             <span style={{ fontSize: "1rem" }}>
-                                                <Link to="/research" className="text-info text-primary">
+                                                <Link to="/research#top" className="text-info text-primary">
                                                     Research
                                                 </Link>
                                             </span>
                                             <br />
                                         </li>
                                         <li className="mbr-text item-wrap">
-                                            <Link to="/development" className="text-info text-primary">
+                                            <Link to="/development#top" className="text-info text-primary">
                                                 Development
                                             </Link>
                                         </li>
                                         <li className="mbr-text item-wrap">
-                                            <Link to="/marketing" className="text-info text-primary">
+                                            <Link to="/marketing#top" className="text-info text-primary">
                                                 Marketing
                                             </Link>
                                         </li>
