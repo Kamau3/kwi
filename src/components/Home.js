@@ -274,7 +274,7 @@ class Index extends React.Component {
                         sustainability and reducing operating risks.
                       </p>
                       <div className="mbr-section-btn">
-                       <Link to="/About" className="btn btn-secondary display-4">
+                       <Link to="/about" className="btn btn-secondary display-4">
                           Read More
                       </Link>
                       </div>
@@ -317,7 +317,7 @@ class Index extends React.Component {
                         </p>
                       </div>
                       <div className="mbr-section-btn item-footer mt-2">
-                        <Link to="/Research" className="btn item-btn btn-info display-4">
+                        <Link to="/research" className="btn item-btn btn-info display-4">
                         Learn More &gt;
                         </Link>
                       </div>
@@ -340,7 +340,7 @@ class Index extends React.Component {
                         </p>
                       </div>
                       <div className="mbr-section-btn item-footer mt-2">
-                       <Link to="/Development" className="btn item-btn btn-info display-4">
+                       <Link to="/development" className="btn item-btn btn-info display-4">
                           Learn More &gt;
                         </Link>
                       </div>
@@ -399,14 +399,14 @@ class Index extends React.Component {
                     <div className="card-wrapper">
                       <div className="card-box align-center">
                         <div className="image-wrapper">
-                          <a href="mailto:info@kwimu.cloud">
+                          <Link to="mailto:info@kwimu.cloud">
                             <span
                               className="mbr-iconfont mobi-mbri-letter mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
                                 fill: "rgb(0, 255, 255)"
                               }} />
-                          </a>
+                          </Link>
                         </div>
                         <h4 className="card-title mbr-fonts-style mb-2 display-2">
                           <strong>Email</strong>
@@ -415,12 +415,12 @@ class Index extends React.Component {
                           We will reply as soon as possible
                         </p>
                         <h5 className="link mbr-fonts-style display-7">
-                          <a
-                            href="mailto:info@kwimu.cloud"
-                            className="text-info text-primary"
+                          <Link to
+                                to="mailto:info@kwimu.cloud"
+                                className="text-info text-primary"
                           >
                             Send us an email
-                          </a>
+                          </Link>
                         </h5>
                       </div>
                     </div>
@@ -429,14 +429,14 @@ class Index extends React.Component {
                     <div className="card-wrapper">
                       <div className="card-box align-center">
                         <div className="image-wrapper">
-                          <a href="https://wa.me/254791472688">
+                          <Link to="https://wa.me/254791472688">
                             <span
                               className="mbr-iconfont mobi-mbri-mobile-2 mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
                                 fill: "rgb(0, 255, 255)"
                               }} />
-                          </a>
+                          </Link>
                         </div>
                         <h4 className="card-title mbr-fonts-style align-center mb-2 display-2">
                           <strong>Phone</strong>
@@ -445,9 +445,9 @@ class Index extends React.Component {
                           Mon - Fri 09:00 - 18:00
                         </p>
                         <h5 className="link mbr-black mbr-fonts-style display-7">
-                          <a href="tel:+254791472688" className="text-info">
+                          <Link to="tel:+254791472688" className="text-info">
                             Call/ WhatsApp (+254) 791472688&nbsp;
-                          </a>
+                          </Link>
                         </h5>
                       </div>
                     </div>
@@ -470,19 +470,19 @@ class Index extends React.Component {
                     <ul className="list mbr-fonts-style display-4">
                       <li className="mbr-text item-wrap">
                         <span style={{ fontSize: "1rem" }}>
-                          <Link to="/Research" className="text-info text-primary">
+                          <Link to="/research" className="text-info text-primary">
                           Research
                           </Link>
                         </span>
                         <br />
                       </li>
                       <li className="mbr-text item-wrap">
-                        <Link to="/Development" className="text-info text-primary">
+                        <Link to="/development" className="text-info text-primary">
                           Development
                         </Link>
                       </li>
                       <li className="mbr-text item-wrap">
-                        <Link to="/Marketing" className="text-info text-primary">
+                        <Link to="/marketing" className="text-info text-primary">
                           Marketing
                         </Link>
                       </li>
