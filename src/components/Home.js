@@ -105,12 +105,13 @@ class Index extends React.Component {
                       </button>
 
 
-                      <a
+                      <Link
+                        to="#features19-a"
                         className="btn btn-secondary display-4"
-                        href="#features19-a"
+                        
                       >
                         Read More
-                      </a>
+                      </Link>
                     </div>
                     <div className="row pt-5 justify-content-center">
                       <div className="col-12 col-md-6 col-lg-3">
