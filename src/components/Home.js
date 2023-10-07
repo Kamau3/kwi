@@ -274,9 +274,9 @@ class Index extends React.Component {
                         sustainability and reducing operating risks.
                       </p>
                       <div className="mbr-section-btn">
-                        <a className="btn btn-secondary display-4" href="about">
+                       <Link to="/About" className="btn btn-secondary display-4">
                           Read More
-                        </a>
+                      </Link>
                       </div>
                     </div>
                   </div>
