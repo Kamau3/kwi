@@ -305,7 +305,7 @@ class Index extends React.Component {
                       <div className="item-img">
                         <img
                           src="images/mbr-5.jpg"
-                          alt="Mobirise Website Builder" />
+                          alt="Placeholder" />
                       </div>
                       <div className="item-content">
                         <h5 className="item-title mbr-fonts-style display-5">
@@ -318,7 +318,7 @@ class Index extends React.Component {
                       </div>
                       <div className="mbr-section-btn item-footer mt-2">
                         <a
-                          href="Research"
+                          href="research"
                           className="btn item-btn btn-info display-4"
                           target="_blank"
                         >
@@ -332,7 +332,7 @@ class Index extends React.Component {
                       <div className="item-img">
                         <img
                           src="images/mbr-2.jpg"
-                          alt="Mobirise Website Builder" />
+                          alt="Placeholder" />
                       </div>
                       <div className="item-content">
                         <h5 className="item-title mbr-fonts-style display-5">
@@ -345,7 +345,7 @@ class Index extends React.Component {
                       </div>
                       <div className="mbr-section-btn item-footer mt-2">
                         <a
-                          href="Development"
+                          href="development"
                           className="btn item-btn btn-info display-4"
                           target="_blank"
                         >
@@ -359,7 +359,7 @@ class Index extends React.Component {
                       <div className="item-img">
                         <img
                           src="images/mbr-1.jpg"
-                          alt="Mobirise Website Builder" />
+                          alt="Placeholder" />
                       </div>
                       <div className="item-content">
                         <h5 className="item-title mbr-fonts-style display-5">
@@ -373,7 +373,7 @@ class Index extends React.Component {
                       </div>
                       <div className="mbr-section-btn item-footer mt-2">
                         <a
-                          href="Marketing"
+                          href="marketing"
                           className="btn item-btn btn-info display-4"
                           target="_blank"
                         >
@@ -482,19 +482,19 @@ class Index extends React.Component {
                     <ul className="list mbr-fonts-style display-4">
                       <li className="mbr-text item-wrap">
                         <span style={{ fontSize: "1rem" }}>
-                          <a href="Research" className="text-info text-primary">
+                          <a href="research" className="text-info text-primary">
                             Research
                           </a>
                         </span>
                         <br />
                       </li>
                       <li className="mbr-text item-wrap">
-                        <a href="Development" className="text-info text-primary">
+                        <a href="development" className="text-info text-primary">
                           Development
                         </a>
                       </li>
                       <li className="mbr-text item-wrap">
-                        <a href="Marketing" className="text-info text-primary">
+                        <a href="marketing" className="text-info text-primary">
                           Marketing
                         </a>
                       </li>
