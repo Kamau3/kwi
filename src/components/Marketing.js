@@ -2,7 +2,7 @@ import React from 'react';
 import ContactForm from './ContactForm';
 import { Element, scroller } from "react-scroll";
 import Navbar from './Navbar';
-
+import { Link } from 'react-router-dom';
 
 
 // Import CSS files
