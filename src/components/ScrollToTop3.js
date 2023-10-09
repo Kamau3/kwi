@@ -1,4 +1,5 @@
 import React from 'react';
+import {Link} from 'react-router';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
 
