@@ -1,9 +1,6 @@
 import React from 'react';
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
-
-
-// Import CSS files
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -14,11 +11,9 @@ import './assets/dropdown/css/style.css';
 import './assets/socicon/css/styles.css';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
-
-// Import the typewriter.js script
 import './assets/typewriter.js';
 
-// Other meta tags
+
 const metaTags = (
     <>
         <meta charSet="UTF-8" />
@@ -81,13 +76,14 @@ function About() {
                                         <strong>About Us</strong>
                                     </h1>
                                     <p className="mbr-text mbr-fonts-style mbr-white display-7">
-                                        Kwimu gives you the freedom to create more without stressing your
+                            We are a team of problem-solvers; We are attracted to challenges.            
+                           At Kwimu, we give you the freedom to create more without stressing your
                                         resources, get to market faster, grow your revenue, and contribute
                                         to a greener future.
                                     </p>
                                     <div className="mbr-section-btn mt-3">
-                                        <Link to="/about#contacts1-v" className="btn btn-secondary display-7">
-                                            Contact Us
+                                        <Link to="/SDGs" className="btn btn-secondary display-7">
+                                            Role
                                         </Link>
                                     </div>
                                 </div>
