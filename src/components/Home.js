@@ -112,12 +112,12 @@ class Index extends React.Component {
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                           <Link to="/research" <span
+                           <Link to="/research"> <span
                               className="mbr-iconfont mobi-mbri-preview mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
                                 fill: "rgb(0, 255, 255)"
-                              }} /> >
+                              }} /> 
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Research</strong>
                             </h4> </Link>
@@ -142,12 +142,12 @@ class Index extends React.Component {
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                           <Link to="/development" <span
+                           <Link to="/development"> <span
                               className="mbr-iconfont mobi-mbri-code mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
                                 fill: "rgb(0, 255, 255)"
-                              }} /> >
+                              }} /> 
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Development</strong>
                             </h4>
@@ -158,13 +158,13 @@ class Index extends React.Component {
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                                <Link to="/marketing"
+                                <Link to="/marketing">
                             <span
                               className="mbr-iconfont mobi-mbri-responsive mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
                                 fill: "rgb(0, 255, 255)"
-                              }} /> >
+                              }} /> 
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Advertising</strong>
                             </h4>
