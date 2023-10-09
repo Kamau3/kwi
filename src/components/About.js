@@ -1,5 +1,6 @@
 import React from 'react';
 import Navbar from './Navbar';
+import ScrollToTop3 from './ScrollToTop3';
 import { Link } from 'react-router-dom';
 import GoldenStars from './GoldenStars';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
@@ -481,11 +482,7 @@ function About() {
                             </div>
                         </div>
                     </section>
-                    <div id="scrollToTop" className="scrollToTop mbr-arrow-up">
-                        <a href="#top" style={{ textAlign: "center" }}>
-                            <i className="mbr-arrow-up-icon mbr-arrow-up-icon-cm cm-icon cm-icon-smallarrow-up" />
-                        </a>
-                    </div>
+                    <ScrollToTop3 />
                     <input name="animation" type="hidden" />
                 </>
 
