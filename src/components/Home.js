@@ -282,7 +282,7 @@ class Index extends React.Component {
                   </div>
                   <div className="col-12 col-lg-6">
                     <div className="image-wrapper">
-                      <img src="images/mbr-1392x903.jpg" alt="R&D" />
+                      <img src="images/imagecompressor/Kwimu-future-min.jpeg" alt="R&D" />
                     </div>
                   </div>
                 </div>
@@ -304,7 +304,7 @@ class Index extends React.Component {
                     <div className="item-wrapper">
                       <div className="item-img">
                         <img
-                          src="images/mbr-5.jpg"
+                          src="images/imagecompressor/Kwimuresearch-min.jpeg"
                           alt="Placeholder" />
                       </div>
                       <div className="item-content">
@@ -327,7 +327,7 @@ class Index extends React.Component {
                     <div className="item-wrapper">
                       <div className="item-img">
                         <img
-                          src="images/mbr-2.jpg"
+                          src="iimages/imagecompressor/Kwimu-Test-Phase-min.png"
                           alt="Placeholder" />
                       </div>
                       <div className="item-content">
@@ -350,7 +350,7 @@ class Index extends React.Component {
                     <div className="item-wrapper">
                       <div className="item-img">
                         <img
-                          src="images/mbr-1.jpg"
+                          src="images/imagecompressor/Tony-KMS-min.gif"
                           alt="Placeholder" />
                       </div>
                       <div className="item-content">
