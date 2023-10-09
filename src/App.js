@@ -10,6 +10,7 @@ import SustainableSolutions from './components/SustainableSolutions';
 import MarketingSolutions from './components/MarketingSolutions';
 import ResearchSolutions from './components/ResearchSolutions';
 import ContactForm from './components/ContactForm';
+import sdgs from './components/sdgs';
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
         <Route path="/researchsolutions" element={<ResearchSolutions />} />
         <Route path="/marketingsolutions" element={<MarketingSolutions />} />
         <Route path="/sustainablesolutions" element={<SustainableSolutions />} />
+        <Route path="/sdgs" element={<sdgs />} />
       </Routes>
     </Router>
   );
