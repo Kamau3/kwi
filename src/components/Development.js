@@ -3,10 +3,6 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from "react-scroll";
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
-
-
-
-// Import CSS files
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -21,7 +17,6 @@ import './assets/typewriter.js';
 
 
 
-// Other meta tags
 const metaTags = (
     <>
         <meta charSet="UTF-8" />
@@ -107,7 +102,7 @@ render() {
 
                                         <a
                                             className="btn btn-secondary display-4"
-                                            href="Development#features20-4"
+                                            href="/sustainablesolutions"
                                         >
                                             Read More
                                         </a>
@@ -153,7 +148,7 @@ render() {
                                                             fill: "rgb(0, 255, 255)"
                                                         }} />
                                                     <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
-                                                        <strong>ESG Planning</strong>
+                                                        <strong>Sustainability Planning</strong>
                                                     </h4>
                                                 </div>
                                             </div>
@@ -376,7 +371,7 @@ render() {
                                         <strong>Development</strong>
                                     </h5>
                                     <ul className="list mbr-fonts-style display-4">
-                                        <p>ESG</p>
+                                        <p>Sustainability Planning</p>
                                         <p>Hardware Development</p>
                                         <p>Software Development</p>
                                     </ul>
