@@ -102,6 +102,7 @@ function About() {
           <strong>About Us</strong>
         </h1>
         <p className="mbr-text mbr-fonts-style mbr-white display-7">
+          We are a team of problem-solvers. We are attracted to tough problems and novelty so we seek to show it in our works. 
           Kwimu gives you the freedom to create more without stressing your
           resources, get to market faster, grow your revenue, and contribute
           to a greener future.
