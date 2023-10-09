@@ -1,12 +1,14 @@
 import React from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
-
 import Home from './components/Home';
 import About from './components/About';
 import Development from './components/Development';
 import Marketing from './components/Marketing';
 import Research from './components/Research';
-
+import SustainableSolutions from './components/SustainableSolutions';
+import MarketingSolutions from './components/MarketingSolutions';
+import ResearchSolutions from './components/ResearchSolutions';
+import SDGs from './components/sdgs';
 import ContactForm from './components/ContactForm';
 
 function App() {
