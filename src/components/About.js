@@ -75,13 +75,13 @@ function About() {
       <div className="col-12 col-lg-7">
         <Carousel showThumbs={false}>
           <div>
-            <img src="images/imagecompressor/Kwimu-future-min" alt="Image 1" />
+            <img src="images/imagecompressor/Kwimu-future-min.jpeg" alt="Image 1" />
           </div>
           <div>
-            <img src="images/imagecompressor/Kwimu-future-min" alt="Image 2" />
+            <img src="images/imagecompressor/Kwimu-future (2)-min.jpeg" alt="Image 2" />
           </div>
           <div>
-            <img src="images/imagecompressor/Kwimu-future-min" alt="Image 3" />
+            <img src="images/imagecompressor/Kwimu-future (3)-min.jpeg" alt="Image 3" />
           </div>
         </Carousel>
       </div>
