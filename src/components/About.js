@@ -2,6 +2,7 @@ import React from 'react';
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
 import GoldenStars from './GoldenStars';
+import { Carousel } from 'react-bootstrap';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
