@@ -112,15 +112,15 @@ class Index extends React.Component {
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                            <span
+                           <Link to="/research" <span
                               className="mbr-iconfont mobi-mbri-preview mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
                                 fill: "rgb(0, 255, 255)"
-                              }} />
+                              }} /> >
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Research</strong>
-                            </h4>
+                            </h4> </Link>
                           </div>
                         </div>
                       </div>
