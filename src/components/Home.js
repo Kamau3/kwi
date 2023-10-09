@@ -112,7 +112,7 @@ class Index extends React.Component {
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                            <span
+                           <Link to="/research"> <span
                               className="mbr-iconfont mobi-mbri-preview mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
@@ -121,13 +121,14 @@ class Index extends React.Component {
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Research</strong>
                             </h4>
+                          </Link>
                           </div>
                         </div>
                       </div>
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                            <span
+                            <Link to="/SDGs"><span
                               className="mbr-iconfont mbri-growing-chart"
                               style={{
                                 color: "rgb(0, 255, 255)",
@@ -136,13 +137,14 @@ class Index extends React.Component {
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Analytics</strong>
                             </h4>
+                                </Link>
                           </div>
                         </div>
                       </div>
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                            <span
+                           <Link to="/development"> <span
                               className="mbr-iconfont mobi-mbri-code mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
@@ -151,13 +153,14 @@ class Index extends React.Component {
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Development</strong>
                             </h4>
+                                </Link>
                           </div>
                         </div>
                       </div>
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                            <span
+                          <Link to="/marketing">  <span
                               className="mbr-iconfont mobi-mbri-responsive mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
@@ -166,6 +169,7 @@ class Index extends React.Component {
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Advertising</strong>
                             </h4>
+                                </Link>
                           </div>
                         </div>
                       </div>
@@ -301,7 +305,7 @@ class Index extends React.Component {
                     <div className="item-wrapper">
                       <div className="item-img">
                         <img
-                          src="images/mbr-5.jpg"
+                          src="images/Kwimuresearch2.jpeg"
                           alt="Placeholder" />
                       </div>
                       <div className="item-content">
@@ -324,7 +328,7 @@ class Index extends React.Component {
                     <div className="item-wrapper">
                       <div className="item-img">
                         <img
-                          src="images/mbr-2.jpg"
+                          src="images/Kwimu-future-min.jpeg"
                           alt="Placeholder" />
                       </div>
                       <div className="item-content">
@@ -347,7 +351,7 @@ class Index extends React.Component {
                     <div className="item-wrapper">
                       <div className="item-img">
                         <img
-                          src="images/mbr-1.jpg"
+                          src="images/Tony-KMS-min.gif"
                           alt="Placeholder" />
                       </div>
                       <div className="item-content">
