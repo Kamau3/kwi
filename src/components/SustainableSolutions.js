@@ -276,7 +276,11 @@ class SustainabilitySolutions extends React.Component {
               </div>
             </div>
           </section>
-          
+          <div id="scrollToTop" className="scrollToTop mbr-arrow-up">
+                            <a href="#top" style={{ textAlign: "center" }}>
+                                <i className="mbr-arrow-up-icon mbr-arrow-up-icon-cm cm-icon cm-icon-smallarrow-up" />
+                            </a>
+                        </div>
           <input name="animation" type="hidden" />
         </>
       </div>
