@@ -327,7 +327,7 @@ class Index extends React.Component {
                     <div className="item-wrapper">
                       <div className="item-img">
                         <img
-                          src="iimages/imagecompressor/Kwimu-future2.png"
+                          src="iimages/imagecompressor/Kwimu-future2.jpeg"
                           alt="Placeholder" />
                       </div>
                       <div className="item-content">
