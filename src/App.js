@@ -6,13 +6,14 @@ import About from './components/About';
 import Development from './components/Development';
 import Marketing from './components/Marketing';
 import Research from './components/Research';
+import ScrollToTop from './ScrollToTop';
 
 import ContactForm from './components/ContactForm';
 
 function App() {
   return (
     <Router>
-      
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
