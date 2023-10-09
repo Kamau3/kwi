@@ -101,7 +101,7 @@ class Index extends React.Component {
                       </button>
 
 
-                      <Link to="/sdgs"
+                      <Link to="/SDGs"
                         className="btn btn-secondary display-4"
                         
                       >
@@ -327,7 +327,7 @@ class Index extends React.Component {
                     <div className="item-wrapper">
                       <div className="item-img">
                         <img
-                          src="iimages/imagecompressor/Kwimu-Test-Phase-min.png"
+                          src="iimages/imagecompressor/Kwimu-future (2)-min.png"
                           alt="Placeholder" />
                       </div>
                       <div className="item-content">
