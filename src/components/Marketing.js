@@ -3,28 +3,20 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from "react-scroll";
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
-
-
-// Import CSS files
+import GoldenStars from './GoldenStars';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
 import './assets/bootstrap/css/bootstrap-grid.min.css';
 import './assets/bootstrap/css/bootstrap-reboot.min.css';
-
 import './assets/animatecss/animate.css';
 import './assets/dropdown/css/style.css';
 import './assets/socicon/css/styles.css';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
-
-// Import js scripts
 import './assets/typewriter.js';
 
 
-
-
-// Other meta tags
 const metaTags = (
     <>
         <meta charSet="UTF-8" />
@@ -76,6 +68,7 @@ class Marketing extends React.Component {
         return (
             <div>
                 <Navbar />
+                <GoldenStars />
                 
                     {metaTags}
                     {titleTag}
@@ -109,12 +102,12 @@ class Marketing extends React.Component {
                                             </button>
 
 
-                                            <a
+                                            <Link to="./marketingsolutions"
                                                 className="btn btn-secondary display-4"
-                                                href="Marketing#features20-q"
+                        
                                             >
                                                 Read More
-                                            </a>
+                                            </Link>
                                         </div>
                                         <div className="row pt-5 justify-content-center">
                                             <div className="col-12 col-md-6 col-lg-3">
@@ -379,7 +372,7 @@ class Marketing extends React.Component {
                                             <strong>Development</strong>
                                         </h5>
                                         <ul className="list mbr-fonts-style display-4">
-                                            <p>ESG</p>
+                                            <p>Sustainability Planning</p>
                                             <p>Hardware Development</p>
                                             <p>Software Development</p>
                                         </ul>
@@ -426,9 +419,9 @@ class Marketing extends React.Component {
                             </div>
                         </section>
                         <div id="scrollToTop" className="scrollToTop mbr-arrow-up">
-                            <a href="#top" style={{ textAlign: "center" }}>
+                            <Link to="#top" style={{ textAlign: "center" }}>
                                 <i className="mbr-arrow-up-icon mbr-arrow-up-icon-cm cm-icon cm-icon-smallarrow-up" />
-                            </a>
+                            </Link>
                         </div>
                         <input name="animation" type="hidden" />
                     </>
