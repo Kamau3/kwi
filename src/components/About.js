@@ -75,13 +75,13 @@ function About() {
       <div className="col-12 col-lg-7">
         <Carousel showThumbs={false}>
           <div>
-            <img src="image1.jpg" alt="Image 1" />
+            <img src="images/imagecompressor/Kwimu-future-min" alt="Image 1" />
           </div>
           <div>
-            <img src="image2.jpg" alt="Image 2" />
+            <img src="images/imagecompressor/Kwimu-future-min" alt="Image 2" />
           </div>
           <div>
-            <img src="image3.jpg" alt="Image 3" />
+            <img src="images/imagecompressor/Kwimu-future-min" alt="Image 3" />
           </div>
         </Carousel>
       </div>
@@ -387,19 +387,19 @@ function About() {
                                     <ul className="list mbr-fonts-style display-4">
                                         <li className="mbr-text item-wrap">
                                             <span style={{ fontSize: "1rem" }}>
-                                                <Link to="/research#top" className="text-info text-primary">
+                                                <Link to="/research" className="text-info text-primary">
                                                     Research
                                                 </Link>
                                             </span>
                                             <br />
                                         </li>
                                         <li className="mbr-text item-wrap">
-                                            <Link to="/development#top" className="text-info text-primary">
+                                            <Link to="/development" className="text-info text-primary">
                                                 Development
                                             </Link>
                                         </li>
                                         <li className="mbr-text item-wrap">
-                                            <Link to="/marketing#top" className="text-info text-primary">
+                                            <Link to="/marketing" className="text-info text-primary">
                                                 Marketing
                                             </Link>
                                         </li>
@@ -423,7 +423,7 @@ function About() {
                                         <strong>Development</strong>
                                     </h5>
                                     <ul className="list mbr-fonts-style display-4">
-                                        <p>ESG</p>
+                                        <p>Sustainability Planning</p>
                                         <p>Hardware Development</p>
                                         <p>Software Development</p>
                                     </ul>
