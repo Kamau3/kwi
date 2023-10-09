@@ -80,15 +80,16 @@ function About() {
         <input type="radio" id="slide2" name="carousel">
         <input type="radio" id="slide3" name="carousel">
         
-          <div class="carousel__slide" id="slide1">
-            <img src="images/imagecompressor/Kwimu-future-min.jpeg" alt="Image 1">
-        </div>
-        <div class="carousel__slide" id="slide2">
-            <img src="images/imagecompressor/Kwimu-future (2)-min.jpeg" alt="Image 2">
-        </div>
-        <div class="carousel__slide" id="slide3">
-            <img src="images/imagecompressor/Kwimu-future (3)-min.jpeg" alt="Image 3">
-        </div>
+          <div className="carousel__slide" id="slide1">
+    <img src="images/imagecompressor/Kwimu-future-min.jpeg" alt="kwimu" />
+</div>
+<div className="carousel__slide" id="slide2">
+    <img src="images/imagecompressor/Kwimu-future (2)-min.jpeg" alt="Kwimu" />
+</div>
+<div className="carousel__slide" id="slide3">
+    <img src="images/imagecompressor/Kwimu-future (3)-min.jpeg" alt="Kwimu" />
+</div>
+
         
         <div class="carousel__nav">
             <label for="slide1"></label>
