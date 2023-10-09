@@ -59,7 +59,7 @@ class MarketingSolutions extends React.Component {
     return (
       <div>
         <Navbar />
-        <GoldenStars />
+        
         
 
         {metaTags}
