@@ -1,7 +1,7 @@
 /* eslint-disable no-unused-vars */
 import React from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
-import ScrollToTop from './ScrollToTop';
+import ScrollToTop2 from './ScrollToTop2';
 import Home from './components/Home';
 import About from './components/About';
 import Development from './components/Development';
@@ -17,7 +17,7 @@ import ContactForm from './components/ContactForm';
 function App() {
   return (
     <Router>
-      <ScrollToTop />
+      <ScrollToTop2 />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
