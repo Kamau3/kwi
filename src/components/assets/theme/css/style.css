@@ -960,10 +960,7 @@ blockquote {
 	left: -2400px;
 }
 
-.gold-leaf {
-  /* ... (previous styles) */
-  left: calc(random() * 100%);
-  top: calc(random() * 100%);
-  animation: float 5s linear infinite, appear 2s linear forwards;
-
-}
+.small-image-8 {
+    width: 150px; 
+    height: auto; 
+  }
