@@ -341,7 +341,7 @@ class Research extends React.Component {
                                             <strong>Development</strong>
                                         </h5>
                                         <ul className="list mbr-fonts-style display-4">
-                                            <p>ESG</p>
+                                            <p>Sustainability Planning</p>
                                             <p>Hardware Development</p>
                                             <p>Software Development</p>
                                         </ul>
