@@ -47,7 +47,7 @@ const googleFonts = (
   </>
 );
 
-class ESGs extends React.Component {
+class sdgs extends React.Component {
   scrollToContactSection = () => {
     scroller.scrollTo('contactSection', {
       spy: true,
@@ -379,4 +379,4 @@ class ESGs extends React.Component {
   }
 }
 
-export default ESGs;
+export default sdgs;
