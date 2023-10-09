@@ -66,30 +66,44 @@ function About() {
                 
 
                     <section
-                        data-bs-version="5.1"
-                        className="header5 cid-tMuwBH0kXp"
-                        id="header5-n"
-                    >
-                        <div className="container">
-                            <div className="row justify-content-end">
-                                <div className="col-12 col-lg-7">
-                                    <h1 className="mbr-section-title mbr-fonts-style mbr-white mb-3 display-1">
-                                        <strong>About Us</strong>
-                                    </h1>
-                                    <p className="mbr-text mbr-fonts-style mbr-white display-7">
-                                        Kwimu gives you the freedom to create more without stressing your
-                                        resources, get to market faster, grow your revenue, and contribute
-                                        to a greener future.
-                                    </p>
-                                    <div className="mbr-section-btn mt-3">
-                                        <Link to="/sdgs" className="btn btn-secondary display-7">
-                                            Contact Us
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+  data-bs-version="5.1"
+  className="header5 cid-tMuwBH0kXp"
+  id="header5-n"
+>
+  <div className="container">
+    <div className="row">
+      <div className="col-12 col-lg-7">
+        <Carousel showThumbs={false}>
+          <div>
+            <img src="image1.jpg" alt="Image 1" />
+          </div>
+          <div>
+            <img src="image2.jpg" alt="Image 2" />
+          </div>
+          <div>
+            <img src="image3.jpg" alt="Image 3" />
+          </div>
+        </Carousel>
+      </div>
+      <div className="col-12 col-lg-5">
+        <h1 className="mbr-section-title mbr-fonts-style mbr-white mb-3 display-1">
+          <strong>About Us</strong>
+        </h1>
+        <p className="mbr-text mbr-fonts-style mbr-white display-7">
+          Kwimu gives you the freedom to create more without stressing your
+          resources, get to market faster, grow your revenue, and contribute
+          to a greener future.
+        </p>
+        <div className="mbr-section-btn mt-3">
+          <Link to="/sdgs" className="btn btn-secondary display-7">
+            Contact Us
+          </Link>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
                     <section
                         data-bs-version="5.1"
                         className="content10 cid-tMupuxZ8Jw"
