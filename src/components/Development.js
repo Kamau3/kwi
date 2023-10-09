@@ -3,10 +3,7 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from "react-scroll";
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
-
-
-
-// Import CSS files
+import GoldenStars from './GoldenStars';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -72,6 +69,7 @@ render() {
     return (
         <div>
             <Navbar />
+            <GoldenStars />
             
                 {metaTags}
                 {titleTag}
@@ -105,12 +103,12 @@ render() {
                                             Hire a Developer
                                         </button>
 
-                                        <a
+                                        <Link to="/sustainablesolutions"
                                             className="btn btn-secondary display-4"
-                                            href="Development#features20-4"
+                                            
                                         >
                                             Read More
-                                        </a>
+                                        </Link>
                                     </div>
                                     <div className="row pt-5 justify-content-center">
                                         <div className="col-12 col-md-6 col-lg-3">
@@ -153,7 +151,7 @@ render() {
                                                             fill: "rgb(0, 255, 255)"
                                                         }} />
                                                     <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
-                                                        <strong>ESG Planning</strong>
+                                                        <strong>Sustainability Planning</strong>
                                                     </h4>
                                                 </div>
                                             </div>
@@ -376,7 +374,7 @@ render() {
                                         <strong>Development</strong>
                                     </h5>
                                     <ul className="list mbr-fonts-style display-4">
-                                        <p>ESG</p>
+                                        <p>Sustainability Planning</p>
                                         <p>Hardware Development</p>
                                         <p>Software Development</p>
                                     </ul>
