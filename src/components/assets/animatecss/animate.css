@@ -4073,21 +4073,23 @@
   animation-name: slideOutUp;
 }
 
+.golden-stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+}
+
 .star {
   position: absolute;
+  width: 10px;
+  height: 10px;
   background-color: gold;
-  clip-path: polygon(50% 0%, 61.8% 38.2%, 100% 50%, 61.8% 61.8%, 50% 100%, 38.2% 61.8%, 0% 50%, 38.2% 38.2%);
-  transform: rotate(36deg);
-  animation: twinkling linear infinite;
-  opacity: 0;
-}
-.circle-star {
-  position: absolute;
-  width: 20px;
-  height: 20px;
-  background: radial-gradient(cyan, transparent); /* Apply the gradient */
   border-radius: 50%;
-  animation: twinkling linear infinite;
+  animation: twinkling 3s ease infinite;
   opacity: 0;
 }
 
@@ -4102,4 +4104,5 @@
     opacity: 0;
   }
 }
+
 
