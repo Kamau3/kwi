@@ -5,18 +5,18 @@ ul, li {
     list-style: none;
 }
 
-/* Center the carousel on the page */
+/* left the carousel on the page */
 body {
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: left;
+    align-items: left;
     min-height: 100vh;
     margin: 0;
     background-color: #f0f0f0;
 }
 
 /* Carousel container */
-.carousel {
+.carousel2 {
     position: relative;
     width: 100%;
     max-width: 600px;
