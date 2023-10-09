@@ -4072,3 +4072,34 @@
   -webkit-animation-name: slideOutUp;
   animation-name: slideOutUp;
 }
+
+.star {
+  position: absolute;
+  background-color: gold;
+  clip-path: polygon(50% 0%, 61.8% 38.2%, 100% 50%, 61.8% 61.8%, 50% 100%, 38.2% 61.8%, 0% 50%, 38.2% 38.2%);
+  transform: rotate(36deg);
+  animation: twinkling linear infinite;
+  opacity: 0;
+}
+.circle-star {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: radial-gradient(cyan, transparent); /* Apply the gradient */
+  border-radius: 50%;
+  animation: twinkling linear infinite;
+  opacity: 0;
+}
+
+@keyframes twinkling {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
