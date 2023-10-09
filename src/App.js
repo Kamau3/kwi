@@ -20,6 +20,10 @@ function App() {
         <Route path="/marketing" element={<Marketing />} />
         <Route path="/research" element={<Research />} />
         <Route path="/contact" element={<ContactForm />} />
+        <Route path="/researchsolutions" element={<ResearchSolutions />} />
+        <Route path="/marketingsolutions" element={<MarketingSolutions />} />
+        <Route path="/sustainablesolutions" element={<SustainableSolutions />} />
+        <Route path="/SDGs" element={<sdgs />} />
       </Routes>
     </Router>
   );
