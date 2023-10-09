@@ -14,6 +14,7 @@ import './assets/socicon/css/styles.css';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
 import './assets/typewriter.js';
+import './assets/animatecss/carousel.css';
 
 const metaTags = (
     <>
@@ -74,17 +75,27 @@ function About() {
   <div className="container">
     <div className="row">
       <div className="col-12 col-lg-7">
-        <Carousel showThumbs={false}>
-          <div>
-            <img src="images/imagecompressor/Kwimu-future-min.jpeg" alt="Image 1" />
-          </div>
-          <div>
-            <img src="images/imagecompressor/Kwimu-future (2)-min.jpeg" alt="Image 2" />
-          </div>
-          <div>
-            <img src="images/imagecompressor/Kwimu-future (3)-min.jpeg" alt="Image 3" />
-          </div>
-        </Carousel>
+           <div class="carousel">
+        <input type="radio" id="slide1" name="carousel" checked>
+        <input type="radio" id="slide2" name="carousel">
+        <input type="radio" id="slide3" name="carousel">
+        
+          <div class="carousel__slide" id="slide1">
+            <img src="images/imagecompressor/Kwimu-future-min.jpeg" alt="Image 1">
+        </div>
+        <div class="carousel__slide" id="slide2">
+            <img src="images/imagecompressor/Kwimu-future (2)-min.jpeg" alt="Image 2">
+        </div>
+        <div class="carousel__slide" id="slide3">
+            <img src="images/imagecompressor/Kwimu-future (3)-min.jpeg" alt="Image 3">
+        </div>
+        
+        <div class="carousel__nav">
+            <label for="slide1"></label>
+            <label for="slide2"></label>
+            <label for="slide3"></label>
+        </div>
+    </div>
       </div>
       <div className="col-12 col-lg-5">
         <h1 className="mbr-section-title mbr-fonts-style mbr-white mb-3 display-1">
