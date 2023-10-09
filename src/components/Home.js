@@ -3,9 +3,7 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from "react-scroll";
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
-
-
-// Import CSS files
+import GoldenStars from './GoldenStars';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -16,11 +14,8 @@ import './assets/dropdown/css/style.css';
 import './assets/socicon/css/styles.css';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
-
-// Import the typewriter.js script
 import './assets/typewriter.js';
 
-// Other meta tags
 const metaTags = (
   <>
     <meta charSet="UTF-8" />
@@ -72,6 +67,7 @@ class Index extends React.Component {
     return (
       <div>
         <Navbar />
+        <GoldenStars />
         
           {metaTags}
           {titleTag}
@@ -105,8 +101,7 @@ class Index extends React.Component {
                       </button>
 
 
-                      <Link
-                        to="#features19-a"
+                      <Link to="/sdgs"
                         className="btn btn-secondary display-4"
                         
                       >
@@ -147,30 +142,33 @@ class Index extends React.Component {
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                            <span
+                           <Link to="/development" <span
                               className="mbr-iconfont mobi-mbri-code mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
                                 fill: "rgb(0, 255, 255)"
-                              }} />
+                              }} /> >
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Development</strong>
                             </h4>
+                                <Link>
                           </div>
                         </div>
                       </div>
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
+                                <Link to="/marketing"
                             <span
                               className="mbr-iconfont mobi-mbri-responsive mobi-mbri"
                               style={{
                                 color: "rgb(0, 255, 255)",
                                 fill: "rgb(0, 255, 255)"
-                              }} />
+                              }} /> >
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Advertising</strong>
                             </h4>
+                                <Link>
                           </div>
                         </div>
                       </div>
@@ -446,7 +444,7 @@ class Index extends React.Component {
                         <p className="mbr-text mbr-fonts-style mb-2 display-4">
                           Mon - Fri 09:00 - 18:00
                         </p>
-                        <h5 className="link mbr-black mbr-fonts-style display-7">
+                        <h5 className="link mbr-white mbr-fonts-style display-7">
                           <Link to="tel:+254791472688" className="text-info">
                             Call/ WhatsApp (+254) 791472688&nbsp;
                           </Link>
@@ -508,7 +506,7 @@ class Index extends React.Component {
                       <strong>Development</strong>
                     </h5>
                     <ul className="list mbr-fonts-style display-4">
-                      <p>ESG</p>
+                      <p>Sustainability Planning</p>
                       <p>Hardware Development</p>
                       <p>Software Development</p>
                     </ul>
