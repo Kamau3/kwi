@@ -3,9 +3,8 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from "react-scroll";
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
-
-
-// Import CSS files
+import GoldenStars from './GoldenStars';
+import './assets/typewriter.js';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -17,10 +16,7 @@ import './assets/socicon/css/styles.css';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
 
-// Import the typewriter.js script
-import './assets/typewriter.js';
 
-// Other meta tags
 const metaTags = (
     <>
         <meta charSet="UTF-8" />
@@ -29,7 +25,7 @@ const metaTags = (
         <link rel="shortcut icon" href="images/logo.svg" type="image/x-icon" />
         <meta
             name="description"
-            content="We walk with you while understanding your ideal market through research, designing and deploying the right-fit products, and creating the publicity needed to land and retain clients."
+            content="We walk with you while understanding your ideal market through quantitative and qualitative research, designing and deploying the right-fit products, and creating the publicity needed to land and retain clients."
         />
     </>
 );
@@ -70,6 +66,7 @@ class Research extends React.Component {
         return (
             <div>
                 <Navbar />
+                <GoldenStars />
                 
                     {metaTags}
                     {titleTag}
@@ -100,15 +97,14 @@ class Research extends React.Component {
 
 
                                             >
-                                                Hire a Researcher
+                                                Request Data
                                             </button>
 
-                                            <a
+                                            <Link to="/researchsolutions"
                                                 className="btn btn-secondary display-4"
-                                                href="Research#features20-4"
                                             >
                                                 Read More
-                                            </a>
+                                            </Link>
                                         </div>
                                         <div className="row pt-5 justify-content-center">
                                             <div className="col-12 col-md-6 col-lg-3">
