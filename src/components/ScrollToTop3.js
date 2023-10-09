@@ -1,5 +1,6 @@
 import React from 'react';
-
+import './assets/theme/css/style.css';
+import './assets/mobirise/css/mbr-additional.css';
 
 function ScrollToTop3() {
  
