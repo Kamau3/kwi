@@ -3,7 +3,6 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from 'react-scroll';
 import Navbar from './Navbar';
 import GoldenStars from './GoldenStars';
-import ScrollToTop3 from './ScrollToTop3';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -297,7 +296,7 @@ class MarketingSolutions extends React.Component {
               </div>
             </div>
           </section>
-          <ScrollToTop3 />
+          
           <input name="animation" type="hidden" />
         </>
       </div>
