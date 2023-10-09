@@ -13,7 +13,7 @@ import './assets/socicon/css/styles.css';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
 import './assets/typewriter.js';
-import './assets/animatecss/carousel.css';
+import './assets/animatecss/carousel2.css';
 
 const metaTags = (
     <>
@@ -74,7 +74,7 @@ function About() {
   <div className="container">
     <div className="row">
       <div className="col-12 col-lg-7">
-        <div className="carousel">
+        <div className="carousel2">
           <input type="radio" id="slide1" name="carousel" checked />
           <input type="radio" id="slide2" name="carousel" />
           <input type="radio" id="slide3" name="carousel" />
