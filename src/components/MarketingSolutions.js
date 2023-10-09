@@ -3,7 +3,6 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from 'react-scroll';
 import Navbar from './Navbar';
 import GoldenStars from './GoldenStars';
-import GoldenBubbles from './GoldenBubbles';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -62,7 +61,7 @@ class MarketingSolutions extends React.Component {
       <div>
         <Navbar />
         <GoldenStars />
-        <GoldenBubbles />
+        
 
         {metaTags}
         {titleTag}
