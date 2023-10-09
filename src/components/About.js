@@ -2,7 +2,6 @@ import React from 'react';
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
 import GoldenStars from './GoldenStars';
-import { Carousel } from 'react-bootstrap';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -92,9 +91,9 @@ function About() {
 
         
         <div class="carousel__nav">
-            <label for="slide1"></label>
-            <label for="slide2"></label>
-            <label for="slide3"></label>
+            <label htmlFor="slide1"></label>
+            <label htmlFor="slide2"></label>
+            <label htmlFor="slide3"></label>
         </div>
     </div>
       </div>
