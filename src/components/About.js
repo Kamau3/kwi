@@ -74,28 +74,27 @@ function About() {
   <div className="container">
     <div className="row">
       <div className="col-12 col-lg-7">
-           <div class="carousel">
-        <input type="radio" id="slide1" name="carousel" checked>
-        <input type="radio" id="slide2" name="carousel">
-        <input type="radio" id="slide3" name="carousel">
-        
-          <div className="carousel__slide" id="slide1">
-    <img src="images/imagecompressor/Kwimu-future-min.jpeg" alt="kwimu" />
-</div>
-<div className="carousel__slide" id="slide2">
-    <img src="images/imagecompressor/Kwimu-future (2)-min.jpeg" alt="Kwimu" />
-</div>
-<div className="carousel__slide" id="slide3">
-    <img src="images/imagecompressor/Kwimu-future (3)-min.jpeg" alt="Kwimu" />
-</div>
+        <div className="carousel">
+          <input type="radio" id="slide1" name="carousel" checked />
+          <input type="radio" id="slide2" name="carousel" />
+          <input type="radio" id="slide3" name="carousel" />
 
-        
-        <div class="carousel__nav">
+          <div className="carousel__slide" id="slide1">
+            <img src="images/imagecompressor/Kwimu-future-min.jpeg" alt="kwimu" />
+          </div>
+          <div className="carousel__slide" id="slide2">
+            <img src="images/imagecompressor/Kwimu-future (2)-min.jpeg" alt="Kwimu" />
+          </div>
+          <div className="carousel__slide" id="slide3">
+            <img src="images/imagecompressor/Kwimu-future (3)-min.jpeg" alt="Kwimu" />
+          </div>
+
+          <div className="carousel__nav">
             <label htmlFor="slide1"></label>
             <label htmlFor="slide2"></label>
             <label htmlFor="slide3"></label>
+          </div>
         </div>
-    </div>
       </div>
       <div className="col-12 col-lg-5">
         <h1 className="mbr-section-title mbr-fonts-style mbr-white mb-3 display-1">
@@ -115,6 +114,7 @@ function About() {
     </div>
   </div>
 </section>
+
 
                     <section
                         data-bs-version="5.1"
