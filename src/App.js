@@ -1,13 +1,14 @@
 import React from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
-
+import ScrollToTop from './ScrollToTop';
 import Home from './components/Home';
 import About from './components/About';
 import Development from './components/Development';
 import Marketing from './components/Marketing';
 import Research from './components/Research';
-import ScrollToTop from './ScrollToTop';
-
+import SustainableSolutions from './components/SustainableSolutions';
+import MarketingSolutions from './components/MarketingSolutions';
+import ResearchSolutions from './components/ResearchSolutions';
 import ContactForm from './components/ContactForm';
 
 function App() {
@@ -21,6 +22,9 @@ function App() {
         <Route path="/marketing" element={<Marketing />} />
         <Route path="/research" element={<Research />} />
         <Route path="/contact" element={<ContactForm />} />
+        <Route path="/researchsolutions" element={<ResearchSolutions />} />
+        <Route path="/marketingsolutions" element={<MarketingSolutions />} />
+        <Route path="/sustainablesolutions" element={<SustainableSolutions />} />
       </Routes>
     </Router>
   );
