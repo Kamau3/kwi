@@ -77,12 +77,17 @@ class ResearchSolutions extends React.Component {
               <div className="media-container">
                 <div className="col-md-12 col-lg-10 m-auto align-center">
                   <h1 className="mbr-section-title mbr-white mbr-fonts-style mb-3 display-1">
-                    <strong>Leverage the Power of Research to Grow Your Business</strong>
+                    <strong>Boost Your Business By Staying Informed</strong>
                   </h1>
                   <p className="mbr-text mbr-white mbr-fonts-style display-7">
-                    Get accurate and timely information on your industry and market today.
+                    Get accurate and timely information that is curated just for you on your industry and market today.
                     We will also inform you of the risks you may face and help you prepare.
                   </p>
+                                <div className="mbr-section-btn align-center">
+                    <button onClick={this.scrollToContactSection} className="btn btn-info display-4">
+                      Get Started
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>
