@@ -1,9 +1,7 @@
 import React from 'react';
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
-
-
-// Import CSS files
+import GoldenStars from './GoldenStars';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -14,11 +12,8 @@ import './assets/dropdown/css/style.css';
 import './assets/socicon/css/styles.css';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
-
-// Import the typewriter.js script
 import './assets/typewriter.js';
 
-// Other meta tags
 const metaTags = (
     <>
         <meta charSet="UTF-8" />
@@ -62,6 +57,7 @@ function About() {
     return (
         <div>
             <Navbar />
+            <GoldenStars />
             
                 {metaTags}
                 {titleTag}
@@ -86,7 +82,7 @@ function About() {
                                         to a greener future.
                                     </p>
                                     <div className="mbr-section-btn mt-3">
-                                        <Link to="/about#contacts1-v" className="btn btn-secondary display-7">
+                                        <Link to="/sdgs" className="btn btn-secondary display-7">
                                             Contact Us
                                         </Link>
                                     </div>
