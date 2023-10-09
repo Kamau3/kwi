@@ -102,7 +102,7 @@ class Marketing extends React.Component {
                                             </button>
 
 
-                                            <Link to="./marketingsolutions"
+                                            <Link to="/marketingsolutions"
                                                 className="btn btn-secondary display-4"
                         
                                             >
