@@ -3,22 +3,16 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from "react-scroll";
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
-
-
-// Import CSS files
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
 import './assets/bootstrap/css/bootstrap-grid.min.css';
 import './assets/bootstrap/css/bootstrap-reboot.min.css';
-
 import './assets/animatecss/animate.css';
 import './assets/dropdown/css/style.css';
 import './assets/socicon/css/styles.css';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
-
-// Import js scripts
 import './assets/typewriter.js';
 
 
@@ -111,7 +105,7 @@ class Marketing extends React.Component {
 
                                             <a
                                                 className="btn btn-secondary display-4"
-                                                href="Marketing#features20-q"
+                                                href="/marketingsolutions"
                                             >
                                                 Read More
                                             </a>
