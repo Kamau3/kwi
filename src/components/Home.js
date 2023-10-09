@@ -151,7 +151,7 @@ class Index extends React.Component {
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Development</strong>
                             </h4>
-                                <Link>
+                                </Link>
                           </div>
                         </div>
                       </div>
@@ -168,7 +168,7 @@ class Index extends React.Component {
                             <h4 className="card-title align-center mbr-black mbr-fonts-style display-7">
                               <strong>Advertising</strong>
                             </h4>
-                                <Link>
+                                </Link>
                           </div>
                         </div>
                       </div>
