@@ -3,9 +3,6 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from "react-scroll";
 import Navbar from './Navbar';
 import { Link } from 'react-router-dom';
-
-
-// Import CSS files
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -16,8 +13,6 @@ import './assets/dropdown/css/style.css';
 import './assets/socicon/css/styles.css';
 import './assets/theme/css/style.css';
 import './assets/mobirise/css/mbr-additional.css';
-
-// Import the typewriter.js script
 import './assets/typewriter.js';
 
 // Other meta tags
@@ -106,7 +101,7 @@ class Index extends React.Component {
 
 
                       <Link
-                        to="#features19-a"
+                        to="/SDGs"
                         className="btn btn-secondary display-4"
                         
                       >
@@ -508,7 +503,7 @@ class Index extends React.Component {
                       <strong>Development</strong>
                     </h5>
                     <ul className="list mbr-fonts-style display-4">
-                      <p>ESG</p>
+                      <p>Sustainability Planning</p>
                       <p>Hardware Development</p>
                       <p>Software Development</p>
                     </ul>
