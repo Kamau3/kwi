@@ -3,6 +3,7 @@ import ContactForm from './ContactForm';
 import { Element, scroller } from 'react-scroll';
 import Navbar from './Navbar';
 import GoldenStars from './GoldenStars';
+import ScrollToTop3 from './ScrollToTop3';
 import './assets/web/assets/mobirise-icons2/mobirise2.css';
 import './assets/web/assets/mobirise-icons/mobirise-icons.css';
 import './assets/bootstrap/css/bootstrap.min.css';
@@ -285,11 +286,7 @@ class ResearchSolutions extends React.Component {
               </div>
             </div>
           </section>
-          <div id="scrollToTop" className="scrollToTop mbr-arrow-up">
-            <a href="#top" style={{ textAlign: 'center' }}>
-              <i className="mbr-arrow-up-icon mbr-arrow-up-icon-cm cm-icon cm-icon-smallarrow-up" />
-            </a>
-          </div>
+          <ScrollToTop3 />
           <input name="animation" type="hidden" />
         </>
       </div>
