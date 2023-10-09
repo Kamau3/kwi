@@ -106,8 +106,8 @@ function About() {
           to a greener future.
         </p>
         <div className="mbr-section-btn mt-3">
-          <Link to="/sdgs" className="btn btn-secondary display-7">
-            Contact Us
+          <Link to="/SDGs" className="btn btn-secondary display-7">
+            SDGs
           </Link>
         </div>
       </div>
