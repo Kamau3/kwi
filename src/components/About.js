@@ -82,7 +82,7 @@ function About() {
                                         to a greener future.
                                     </p>
                                     <div className="mbr-section-btn mt-3">
-                                        <Link to="/SDGs" className="btn btn-secondary display-7">
+                                        <Link to="/Goals" className="btn btn-secondary display-7">
                                             Role
                                         </Link>
                                     </div>
