@@ -8,7 +8,7 @@ import Research from './components/Research';
 import SustainableSolutions from './components/SustainableSolutions';
 import MarketingSolutions from './components/MarketingSolutions';
 import ResearchSolutions from './components/ResearchSolutions';
-import SDGs from './components/sdgs';
+import sdgs from './components/sdgs';
 import ContactForm from './components/ContactForm';
 
 function App() {
