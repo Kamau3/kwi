@@ -8,7 +8,7 @@ import Research from './components/Research';
 import SustainableSolutions from './components/SustainableSolutions';
 import MarketingSolutions from './components/MarketingSolutions';
 import ResearchSolutions from './components/ResearchSolutions';
-import sdgs from './components/sdgs';
+import Goals from './components/Goals';
 import ContactForm from './components/ContactForm';
 
 function App() {
@@ -25,7 +25,7 @@ function App() {
         <Route path="/researchsolutions" element={<ResearchSolutions />} />
         <Route path="/marketingsolutions" element={<MarketingSolutions />} />
         <Route path="/sustainablesolutions" element={<SustainableSolutions />} />
-        <Route path="/SDGs" element={<sdgs />} />
+        <Route path="/Goals" element={<Goals />} />
       </Routes>
     </Router>
   );
