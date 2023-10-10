@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter as Router, Route, Routes, useLocation, Redirect } from 'react-router-dom';
+import { BrowserRouter as Router, Route, Routes, useLocation } from 'react-router-dom';
 import Home from './components/Home';
 import About from './components/About';
 import Development from './components/Development';
@@ -22,9 +22,8 @@ function ScrollToTop() {
 }
 
 function NotFound() {
-  return <Redirect to="/" />;
+  return <div>Page Not Found. <a href="/">Go back to the home page.</a></div>;
 }
-
 
 function App() {
   return (
@@ -40,8 +39,8 @@ function App() {
         <Route path="/researchsolutions" element={<ResearchSolutions />} />
         <Route path="/marketingsolutions" element={<MarketingSolutions />} />
         <Route path="/sustainablesolutions" element={<SustainableSolutions />} />
-        <Route path="/Goals" element={<Goals />} />
-        <Route path="/*" element={<NotFound />} />
+        <Route path="/goals" element={<Goals />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </Router>
   );
