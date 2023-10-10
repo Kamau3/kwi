@@ -1,5 +1,5 @@
-import React from 'react';
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import React, { useEffect } from 'react';
+import { BrowserRouter as Router, Route, Routes, useLocation, Redirect } from 'react-router-dom';
 import Home from './components/Home';
 import About from './components/About';
 import Development from './components/Development';
@@ -11,10 +11,25 @@ import ResearchSolutions from './components/ResearchSolutions';
 import Goals from './components/Goals';
 import ContactForm from './components/ContactForm';
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
+
+function NotFound() {
+  return <Redirect to="/" />;
+}
+
+
 function App() {
   return (
     <Router>
-      
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -26,6 +41,7 @@ function App() {
         <Route path="/marketingsolutions" element={<MarketingSolutions />} />
         <Route path="/sustainablesolutions" element={<SustainableSolutions />} />
         <Route path="/Goals" element={<Goals />} />
+        <Route path="/*" element={<NotFound />} />
       </Routes>
     </Router>
   );
