@@ -128,7 +128,7 @@ class Index extends React.Component {
                       <div className="col-12 col-md-6 col-lg-3">
                         <div className="card-wrapper">
                           <div className="card-box align-center">
-                            <Link to="/SDGs"><span
+                            <Link to="/Goals"><span
                               className="mbr-iconfont mbri-growing-chart"
                               style={{
                                 color: "rgb(0, 255, 255)",
