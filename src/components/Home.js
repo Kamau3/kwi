@@ -101,7 +101,7 @@ class Index extends React.Component {
 
 
                       <Link
-                        to="/SDGs"
+                        to="/Goals"
                         className="btn btn-secondary display-4"
                         
                       >
